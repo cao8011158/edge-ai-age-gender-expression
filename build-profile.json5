@@ -1,0 +1,57 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\nibaba\\.ohos\\config\\default_HarmonyBenchmarkApp2_ZQKQKOmnWVOxmA01mx0hsjRL7Gln7rDekMDiJT1m_40=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A2199C525E96DB3E816BB038999ED9923039724B429DA5CD2E54988F51D286CA2F60699721660",
+          "profile": "C:\\Users\\nibaba\\.ohos\\config\\default_HarmonyBenchmarkApp2_ZQKQKOmnWVOxmA01mx0hsjRL7Gln7rDekMDiJT1m_40=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\nibaba\\.ohos\\config\\default_HarmonyBenchmarkApp2_ZQKQKOmnWVOxmA01mx0hsjRL7Gln7rDekMDiJT1m_40=.p12",
+          "storePassword": "0000001AFD1EF12829625D0324A59B3A985F248404B3895E9B25ED96AD8CC4942711BF28F55626F5534B"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "nativeCompiler": "BiSheng",
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
