@@ -37,8 +37,4 @@ MobileNetV2-based multi-task classifier
 -   PyTorch → ONNX → MindSpore Lite
 -   Input: 1×3×224×224
 
-## Usage
 
-Train: python train.py
-
-Test: python test.py
